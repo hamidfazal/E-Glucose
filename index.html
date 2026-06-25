@@ -1,0 +1,1060 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Diabetes Mellitus &amp; Glucose Disorders | Dr. Hamid Fazal's Clinical Endocrinology Series</title>
+    <style>
+        /* ── Reset & Base ── */
+        *,
+        *::before,
+        *::after {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary: #0a3d6b;
+            --primary-light: #1a5a8a;
+            --primary-dark: #062a4a;
+            --primary-bg: #eef4fa;
+            --accent: #2b7fc1;
+            --text: #1e2a3a;
+            --text-light: #4a5a6e;
+            --white: #ffffff;
+            --shadow: 0 8px 30px rgba(10, 61, 107, 0.10);
+            --shadow-hover: 0 12px 40px rgba(10, 61, 107, 0.18);
+            --radius: 16px;
+            --radius-sm: 10px;
+            --font: 'Segoe UI', system-ui, -apple-system, sans-serif;
+            --max-width: 1200px;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: var(--font);
+            background: #f7faff;
+            color: var(--text);
+            line-height: 1.7;
+            padding: 0 20px;
+        }
+
+        .container {
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 20px 0 40px;
+        }
+
+        a {
+            color: var(--accent);
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        /* ── Typography ── */
+        h1,
+        h2,
+        h3,
+        h4,
+        h5 {
+            font-weight: 600;
+            line-height: 1.3;
+            color: var(--primary-dark);
+            margin-top: 1.8rem;
+            margin-bottom: 0.6rem;
+        }
+
+        h1 {
+            font-size: 2.6rem;
+            margin-top: 0.2rem;
+            margin-bottom: 0.3rem;
+        }
+        h2 {
+            font-size: 1.9rem;
+            border-bottom: 3px solid var(--primary-bg);
+            padding-bottom: 0.4rem;
+            margin-top: 2.8rem;
+        }
+        h3 {
+            font-size: 1.4rem;
+            margin-top: 1.8rem;
+        }
+        h4 {
+            font-size: 1.15rem;
+            margin-top: 1.4rem;
+        }
+
+        p {
+            margin-bottom: 1rem;
+        }
+
+        ul,
+        ol {
+            padding-left: 1.6rem;
+            margin-bottom: 1rem;
+        }
+        li {
+            margin-bottom: 0.3rem;
+        }
+
+        .text-muted {
+            color: var(--text-light);
+            font-size: 0.95rem;
+        }
+
+        /* ── Cards ── */
+        .card {
+            background: var(--white);
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+            padding: 1.8rem 2rem;
+            margin-bottom: 2rem;
+            transition: box-shadow 0.25s ease, transform 0.2s ease;
+        }
+        .card:hover {
+            box-shadow: var(--shadow-hover);
+            transform: translateY(-2px);
+        }
+
+        .card-soft {
+            background: var(--primary-bg);
+            border-left: 5px solid var(--accent);
+            box-shadow: none;
+        }
+        .card-soft:hover {
+            box-shadow: var(--shadow);
+            transform: none;
+        }
+
+        .card-pearl {
+            background: #f0f7fe;
+            border-radius: var(--radius);
+            border-left: 6px solid var(--primary);
+            padding: 1.5rem 1.8rem;
+            margin: 1.5rem 0;
+        }
+
+        .card-emergency {
+            background: #fff6f0;
+            border-radius: var(--radius);
+            border-left: 6px solid #c0392b;
+            padding: 1.5rem 1.8rem;
+            margin: 1.5rem 0;
+        }
+
+        .card-pitfall {
+            background: #fef9ef;
+            border-radius: var(--radius);
+            border-left: 6px solid #e67e22;
+            padding: 1.5rem 1.8rem;
+            margin: 1.5rem 0;
+        }
+
+        .card-takehome {
+            background: #eaf7ec;
+            border-radius: var(--radius);
+            border-left: 6px solid #27ae60;
+            padding: 1.5rem 1.8rem;
+            margin: 1.5rem 0;
+        }
+
+        .card-clinical {
+            background: #f4f0fa;
+            border-radius: var(--radius);
+            border-left: 6px solid #8e44ad;
+            padding: 1.5rem 1.8rem;
+            margin: 1.5rem 0;
+        }
+
+        .card-highlight {
+            background: #eaf3fb;
+            border-radius: var(--radius);
+            padding: 1.2rem 1.6rem;
+            margin: 1.2rem 0;
+            border: 1px solid #cde0f0;
+        }
+
+        /* ── Hero ── */
+        .hero {
+            background: linear-gradient(145deg, var(--primary-dark) 0%, var(--primary) 70%, var(--primary-light) 100%);
+            color: var(--white);
+            padding: 2.8rem 2.5rem 2.2rem;
+            border-radius: var(--radius);
+            margin-bottom: 2.5rem;
+            box-shadow: 0 10px 40px rgba(10, 61, 107, 0.25);
+            position: relative;
+            overflow: hidden;
+        }
+        .hero::after {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -20%;
+            width: 60%;
+            height: 200%;
+            background: rgba(255, 255, 255, 0.04);
+            transform: rotate(15deg);
+            pointer-events: none;
+        }
+        .hero .series-brand {
+            font-size: 0.85rem;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            opacity: 0.8;
+            font-weight: 400;
+            margin-bottom: 0.5rem;
+        }
+        .hero h1 {
+            color: var(--white);
+            font-size: 2.8rem;
+            font-weight: 700;
+            margin-bottom: 0.3rem;
+            position: relative;
+            z-index: 1;
+        }
+        .hero .tagline {
+            font-size: 1.15rem;
+            opacity: 0.9;
+            font-weight: 300;
+            max-width: 700px;
+            position: relative;
+            z-index: 1;
+            margin-top: 0.2rem;
+        }
+        .hero .topic-subtitle {
+            display: inline-block;
+            background: rgba(255, 255, 255, 0.13);
+            padding: 0.3rem 1.2rem;
+            border-radius: 40px;
+            font-size: 0.85rem;
+            letter-spacing: 0.5px;
+            margin-top: 0.6rem;
+            backdrop-filter: blur(4px);
+            border: 1px solid rgba(255, 255, 255, 0.10);
+        }
+
+        /* ── Author Profile ── */
+        .author-card {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1.8rem;
+            align-items: flex-start;
+            padding: 1.8rem 2rem;
+        }
+        .author-avatar {
+            flex: 0 0 120px;
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            overflow: hidden;
+            border: 4px solid var(--primary-bg);
+            box-shadow: var(--shadow);
+            background: var(--primary-bg);
+        }
+        .author-avatar img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        .author-info {
+            flex: 1;
+            min-width: 220px;
+        }
+        .author-info .name {
+            font-size: 1.6rem;
+            font-weight: 700;
+            color: var(--primary-dark);
+            margin-bottom: 0.1rem;
+        }
+        .author-info .credentials {
+            font-size: 0.95rem;
+            color: var(--text-light);
+            margin-bottom: 0.4rem;
+        }
+        .author-info .bio {
+            font-size: 0.98rem;
+            margin-bottom: 0.6rem;
+        }
+        .author-info .quote {
+            font-style: italic;
+            color: var(--primary-light);
+            font-size: 1rem;
+            border-left: 3px solid var(--accent);
+            padding-left: 0.8rem;
+            margin: 0.6rem 0 0.4rem;
+        }
+        .badge-group {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.4rem 0.6rem;
+            margin-top: 0.5rem;
+        }
+        .badge {
+            background: var(--primary-bg);
+            color: var(--primary-dark);
+            font-size: 0.7rem;
+            font-weight: 600;
+            padding: 0.25rem 0.9rem;
+            border-radius: 40px;
+            letter-spacing: 0.3px;
+            text-transform: uppercase;
+            border: 1px solid rgba(10, 61, 107, 0.10);
+            display: inline-block;
+        }
+        .badge-accent {
+            background: var(--primary);
+            color: var(--white);
+            border-color: var(--primary);
+        }
+
+        /* ── Tables ── */
+        .table-wrap {
+            overflow-x: auto;
+            margin: 1.2rem 0;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.95rem;
+            background: var(--white);
+            border-radius: var(--radius-sm);
+            overflow: hidden;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+        }
+        th,
+        td {
+            padding: 0.75rem 1rem;
+            text-align: left;
+            border-bottom: 1px solid #e8edf4;
+        }
+        th {
+            background: var(--primary-bg);
+            color: var(--primary-dark);
+            font-weight: 600;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 0.4px;
+        }
+        tr:last-child td {
+            border-bottom: none;
+        }
+        tr:hover td {
+            background: #f8faff;
+        }
+
+        /* ── Algorithm / Flow ── */
+        .algorithm-step {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.8rem 1.2rem;
+            align-items: center;
+            padding: 0.6rem 0;
+            border-bottom: 1px dashed #dce5ef;
+        }
+        .algorithm-step:last-child {
+            border-bottom: none;
+        }
+        .algorithm-step .step-label {
+            font-weight: 700;
+            color: var(--primary);
+            min-width: 60px;
+            font-size: 0.9rem;
+        }
+        .algorithm-step .step-content {
+            flex: 1;
+        }
+        .algorithm-box {
+            background: var(--primary-bg);
+            border-radius: var(--radius-sm);
+            padding: 1.2rem 1.6rem;
+            margin: 0.6rem 0;
+            border: 1px solid #d4e2f0;
+        }
+
+        .flow-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.8rem 1.5rem;
+            align-items: center;
+            margin: 0.5rem 0;
+        }
+        .flow-arrow {
+            font-size: 1.4rem;
+            color: var(--accent);
+            font-weight: 300;
+        }
+
+        /* ── Grid / Layout helpers ── */
+        .grid-2 {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.5rem;
+        }
+
+        .mt-1 {
+            margin-top: 0.8rem;
+        }
+        .mt-2 {
+            margin-top: 1.6rem;
+        }
+        .mb-1 {
+            margin-bottom: 0.8rem;
+        }
+        .mb-2 {
+            margin-bottom: 1.6rem;
+        }
+
+        /* ── Footer ── */
+        .footer {
+            margin-top: 3rem;
+            padding: 2rem 0 1.2rem;
+            border-top: 2px solid var(--primary-bg);
+            text-align: center;
+            font-size: 0.9rem;
+            color: var(--text-light);
+        }
+        .footer .brand {
+            font-weight: 600;
+            color: var(--primary);
+        }
+
+        /* ── Responsive ── */
+        @media (max-width: 820px) {
+            .grid-2 {
+                grid-template-columns: 1fr;
+            }
+            .hero h1 {
+                font-size: 2rem;
+            }
+            .hero {
+                padding: 2rem 1.5rem;
+            }
+            .card {
+                padding: 1.4rem 1.2rem;
+            }
+            .author-card {
+                flex-direction: column;
+                align-items: center;
+                text-align: center;
+            }
+            .author-info .quote {
+                border-left: none;
+                padding-left: 0;
+                border-top: 2px solid var(--accent);
+                padding-top: 0.6rem;
+            }
+            .badge-group {
+                justify-content: center;
+            }
+            .author-avatar {
+                flex: 0 0 100px;
+                width: 100px;
+                height: 100px;
+            }
+            h2 {
+                font-size: 1.6rem;
+            }
+            h3 {
+                font-size: 1.25rem;
+            }
+            .algorithm-step {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+        }
+
+        @media (max-width: 480px) {
+            body {
+                padding: 0 12px;
+            }
+            .hero h1 {
+                font-size: 1.6rem;
+            }
+            .hero .tagline {
+                font-size: 1rem;
+            }
+            .card {
+                padding: 1rem;
+            }
+            table {
+                font-size: 0.82rem;
+            }
+            th,
+            td {
+                padding: 0.5rem 0.6rem;
+            }
+        }
+
+        /* ── Print-friendly ── */
+        @media print {
+            .hero {
+                background: var(--primary-dark) !important;
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+            .card {
+                box-shadow: none !important;
+                border: 1px solid #ddd;
+            }
+            .card:hover {
+                transform: none !important;
+            }
+            body {
+                background: #fff;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+
+        <!-- ═══ HERO ═══ -->
+        <header class="hero">
+            <div class="series-brand">Dr. Hamid Fazal · Clinical Endocrinology &amp; Metabolic Medicine Series</div>
+            <h1>Diabetes Mellitus &amp; Glucose Disorders</h1>
+            <div class="tagline">Understanding hormonal and metabolic disorders through clinical reasoning, evidence, and compassionate care</div>
+            <span class="topic-subtitle">Comprehensive Consultant-Level Teaching Module</span>
+        </header>
+
+        <!-- ═══ AUTHOR PROFILE ═══ -->
+        <section class="card author-card">
+            <div class="author-avatar">
+                <img src="https://i.ibb.co/YFQ2M7Jp/IMG-20230818-WA0013.jpg" alt="Dr. Hamid Fazal" loading="lazy" />
+            </div>
+            <div class="author-info">
+                <div class="name">Dr. Hamid Fazal</div>
+                <div class="credentials">MBBS, MD, ECFMG Certified, PGD (Nutrition)</div>
+                <p class="bio">
+                    Dr. Hamid Fazal is a physician with interests spanning Internal Medicine, Endocrinology, Metabolic Medicine,
+                    Clinical Nutrition, Neuropsychiatry, Cognitive Aging, Dementia, Chronic Kidney Disease, Dialysis Care, and
+                    Medical Education. His educational philosophy emphasizes bedside medicine, clinical reasoning, evidence-based
+                    practice, and compassionate patient-centered care. Through this series, he aims to bridge theoretical knowledge
+                    with practical medicine, helping learners understand not only <em>what</em> clinicians do, but <em>why</em>
+                    they make decisions.
+                </p>
+                <div class="badge-group">
+                    <span class="badge">Internal Medicine</span>
+                    <span class="badge badge-accent">Endocrinology</span>
+                    <span class="badge">Metabolic Medicine</span>
+                    <span class="badge">Diabetes Care</span>
+                    <span class="badge">Clinical Nutrition</span>
+                    <span class="badge">Clinical Reasoning</span>
+                    <span class="badge">Medical Education</span>
+                    <span class="badge">CKD &amp; Dialysis Care</span>
+                    <span class="badge">Community Mental Health</span>
+                </div>
+                <div class="quote">
+                    &ldquo;Understanding hormonal and metabolic disorders through clinical reasoning, evidence, and compassionate care.&rdquo;
+                </div>
+            </div>
+        </section>
+
+        <!-- ═══ LEARNING OBJECTIVES ═══ -->
+        <section class="card card-soft">
+            <h2 style="margin-top:0; border-bottom:none; padding-bottom:0;">Learning Objectives</h2>
+            <p>By the end of this module, the learner will be able to:</p>
+            <ul>
+                <li><strong>Classify</strong> diabetes mellitus and related glucose disorders using current pathophysiological and clinical frameworks.</li>
+                <li><strong>Interpret</strong> the presenting features of type 1, type 2, gestational, and monogenic diabetes through a clinical-reasoning lens.</li>
+                <li><strong>Apply</strong> evidence-based diagnostic algorithms, including dynamic testing and continuous glucose monitoring.</li>
+                <li><strong>Design</strong> individualized management plans incorporating lifestyle therapy, pharmacotherapy, and risk-reduction strategies.</li>
+                <li><strong>Recognize</strong> and manage endocrine emergencies: DKA, HHS, and severe hypoglycemia.</li>
+                <li><strong>Anticipate</strong> complications and implement screening, prevention, and multidisciplinary care.</li>
+            </ul>
+        </section>
+
+        <!-- ═══ CLINICAL INTRODUCTION ═══ -->
+        <section class="card">
+            <h2 style="margin-top:0;">Clinical Introduction</h2>
+            <p><strong>Scenario:</strong> You are called to see a 54-year-old man in the outpatient clinic. He has a 10-year history of hypertension and a body mass index of 31 kg/m². He reports progressive fatigue, polyuria, and nocturia for the past 4 months. His random plasma glucose is 268 mg/dL (14.9 mmol/L), and his HbA1c is 8.9% (74 mmol/mol). He is surprised by the diagnosis because he &ldquo;feels fine otherwise.&rdquo;</p>
+            <p>This is a common presentation of type 2 diabetes — often asymptomatic or minimally symptomatic in its early phase. Yet the underlying metabolic derangement has been evolving for years. As clinicians, we must look beyond the glucose number: we need to understand the pathophysiology, assess the patient&rsquo;s unique risk profile, and tailor therapy that addresses both glycemia and the broader cardiometabolic context.</p>
+            <p>In this module, we will walk through the spectrum of diabetes and glucose disorders, from prediabetes to the complex management of advanced disease, always anchoring our discussion in clinical reasoning, pathophysiology, and patient-centred care.</p>
+        </section>
+
+        <!-- ═══ ANATOMY & PHYSIOLOGY ═══ -->
+        <section class="card">
+            <h2>Anatomy &amp; Physiology Review</h2>
+            <h3>Glucose Homeostasis</h3>
+            <p>Glucose is the primary fuel for the brain and a critical substrate for all tissues. Its concentration in the blood is tightly regulated within a narrow range (70–100 mg/dL fasting) through a sophisticated interplay of hormones, primarily insulin and glucagon, along with counter-regulatory hormones (cortisol, growth hormone, catecholamines).</p>
+            <div class="card-highlight">
+                <strong>Key concept:</strong> After a meal, glucose enters the bloodstream, stimulating pancreatic β-cells to secrete insulin. Insulin promotes glucose uptake into muscle and adipose tissue, suppresses hepatic glucose production, and shifts metabolism toward storage (glycogen, fat). Between meals, falling insulin and rising glucagon release hepatic glucose stores (glycogenolysis) and stimulate gluconeogenesis to maintain euglycemia.
+            </div>
+            <h3>Insulin Physiology</h3>
+            <p>Insulin is synthesized as proinsulin and cleaved to active insulin and C-peptide. It acts through the insulin receptor, a tyrosine kinase that triggers a cascade of intracellular signalling. In target tissues (liver, muscle, adipose), insulin:</p>
+            <ul>
+                <li><strong>Liver:</strong> Suppresses gluconeogenesis, stimulates glycogen synthesis, promotes lipogenesis.</li>
+                <li><strong>Muscle:</strong> Promotes glucose uptake (GLUT4 translocation), glycogen synthesis, and protein synthesis.</li>
+                <li><strong>Adipose:</strong> Stimulates glucose uptake, lipogenesis, and inhibits lipolysis.</li>
+            </ul>
+            <p>In diabetes, this finely tuned system is disrupted — either by absolute insulin deficiency (type 1), progressive insulin resistance with relative deficiency (type 2), or other mechanisms (gestational, monogenic, secondary).</p>
+            <h3>Counter-Regulatory Hormones</h3>
+            <p>Glucagon (from pancreatic α-cells) is the primary counter-regulatory hormone; it stimulates glycogenolysis and gluconeogenesis. Cortisol, growth hormone, and catecholamines also raise glucose during stress. In diabetes, the balance tips: either insulin is insufficient to restrain hepatic glucose output, or counter-regulation is impaired (as in recurrent hypoglycemia).</p>
+        </section>
+
+        <!-- ═══ EPIDEMIOLOGY & RISK FACTORS ═══ -->
+        <section class="card">
+            <h2>Epidemiology &amp; Risk Factors</h2>
+            <p>Diabetes mellitus is a global pandemic. As of 2024, more than 540 million adults worldwide have diabetes, with type 2 accounting for 90–95% of cases. The prevalence continues to rise, driven by obesity, sedentary lifestyles, and aging populations.</p>
+            <div class="grid-2">
+                <div>
+                    <h4>Type 1 Diabetes</h4>
+                    <ul>
+                        <li>Peak onset: childhood and adolescence, but can occur at any age.</li>
+                        <li>Incidence varies widely; highest in Finland and Sardinia.</li>
+                        <li>Strong genetic predisposition (HLA-DR3/DR4).</li>
+                        <li>Autoimmune trigger (viral, environmental).</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Type 2 Diabetes</h4>
+                    <ul>
+                        <li>Strongly associated with obesity, physical inactivity, and family history.</li>
+                        <li>Ethnic predisposition: South Asian, African-Caribbean, Hispanic, Indigenous populations.</li>
+                        <li>Polygenic; heritability estimated at 30–70%.</li>
+                        <li>Increasingly diagnosed in younger adults and adolescents.</li>
+                    </ul>
+                </div>
+            </div>
+            <h4>Other Risk Factors</h4>
+            <ul>
+                <li><strong>Prediabetes:</strong> Impaired fasting glucose (IFG) or impaired glucose tolerance (IGT).</li>
+                <li><strong>Metabolic syndrome:</strong> Central obesity, dyslipidaemia, hypertension.</li>
+                <li><strong>Gestational diabetes:</strong> Increases risk of subsequent type 2 diabetes.</li>
+                <li><strong>Medications:</strong> Glucocorticoids, atypical antipsychotics, immunosuppressants.</li>
+                <li><strong>Endocrine disorders:</strong> Cushing&rsquo;s syndrome, acromegaly, pheochromocytoma.</li>
+            </ul>
+        </section>
+
+        <!-- ═══ PATHOPHYSIOLOGY ═══ -->
+        <section class="card">
+            <h2>Pathophysiology</h2>
+            <h3>Type 1 Diabetes Mellitus</h3>
+            <p>Type 1 diabetes is an autoimmune disease characterized by T-cell–mediated destruction of pancreatic β-cells. The autoimmune process is triggered in genetically susceptible individuals, leading to the appearance of islet autoantibodies (GAD, IA-2, ZnT8, insulin) years before clinical onset. By the time symptoms appear, 80–90% of β-cells have been destroyed. The resulting absolute insulin deficiency leads to hyperglycaemia, ketosis, and catabolism.</p>
+            <div class="card-clinical">
+                <strong>Bedside insight:</strong> Patients with new-onset type 1 often present with rapid weight loss, polyuria, polydipsia, and sometimes DKA. The absence of C-peptide and presence of autoantibodies confirm the diagnosis. The clinician must recognise that these patients are exquisitely sensitive to insulin and require immediate replacement therapy.
+            </div>
+
+            <h3>Type 2 Diabetes Mellitus</h3>
+            <p>The pathophysiology of type 2 is more complex and evolves over years. Two core defects are central:</p>
+            <ol>
+                <li><strong>Insulin resistance</strong> — reduced sensitivity of target tissues (liver, muscle, adipose) to insulin, driven by obesity, lipotoxicity, inflammation, and genetic factors.</li>
+                <li><strong>β-cell dysfunction</strong> — progressive failure of pancreatic β-cells to compensate for insulin resistance. Initially, β-cells increase insulin secretion (hyperinsulinaemia); over time, they become exhausted, leading to relative insulin deficiency.</li>
+            </ol>
+            <p>Additional derangements include increased hepatic glucose production (gluconeogenesis), enhanced lipolysis, and gut-derived incretin deficiency. The result: chronic hyperglycaemia, which itself exacerbates insulin resistance and β-cell dysfunction through glucose toxicity (the &ldquo;glucotoxic&rdquo; cycle).</p>
+
+            <h3>Other Forms</h3>
+            <ul>
+                <li><strong>Prediabetes:</strong> Impaired fasting glucose (100–125 mg/dL) or impaired glucose tolerance (2-hour glucose 140–199 mg/dL). This is a state of increased risk, not a disease entity, but it is a critical opportunity for intervention.</li>
+                <li><strong>Gestational Diabetes:</strong> Glucose intolerance first recognised during pregnancy, driven by placental hormones that induce insulin resistance. It confers risks to both mother and child.</li>
+                <li><strong>Monogenic Diabetes (MODY):</strong> Caused by single-gene mutations (e.g., HNF1A, HNF4A, GCK). Usually diagnosed in young, non-obese individuals with autosomal dominant inheritance. Often misclassified as type 1 or type 2.</li>
+                <li><strong>LADA:</strong> Latent Autoimmune Diabetes in Adults — a slowly progressive form of autoimmune diabetes presenting in adulthood, often initially misdiagnosed as type 2.</li>
+            </ul>
+        </section>
+
+        <!-- ═══ CLINICAL PRESENTATION ═══ -->
+        <section class="card">
+            <h2>Clinical Presentation</h2>
+            <h3>History</h3>
+            <ul>
+                <li><strong>Classic symptoms:</strong> Polyuria, polydipsia, polyphagia, blurred vision, weight loss.</li>
+                <li><strong>Type 1:</strong> Often acute onset, with marked weight loss and ketosis; may present with DKA.</li>
+                <li><strong>Type 2:</strong> Often insidious; many patients are asymptomatic for years. Symptoms appear when glycaemia is markedly elevated or complications develop.</li>
+                <li><strong>Other clues:</strong> Recurrent infections (vulvovaginal candidiasis, urinary tract infections), delayed wound healing, fatigue, nocturia.</li>
+            </ul>
+            <h3>Physical Examination</h3>
+            <ul>
+                <li><strong>General:</strong> Obesity (especially central) or weight loss; signs of dehydration.</li>
+                <li><strong>Skin:</strong> Acanthosis nigricans (insulin resistance marker), diabetic dermopathy, xanthomata.</li>
+                <li><strong>Fundoscopy:</strong> Retinopathy (microaneurysms, haemorrhages, exudates).</li>
+                <li><strong>Neurological:</strong> Peripheral neuropathy (glove-and-stocking sensory loss, reduced ankle reflexes).</li>
+                <li><strong>Vascular:</strong> Diminished pulses, bruits (carotid, femoral), foot ulceration, or callosities.</li>
+            </ul>
+            <div class="card-clinical">
+                <strong>Bedside clue:</strong> In an obese patient with acanthosis nigricans and hypertension, think of type 2 diabetes with insulin resistance. In a lean patient with rapid onset of symptoms and ketonuria, think of type 1 or LADA.
+            </div>
+        </section>
+
+        <!-- ═══ CLINICAL REASONING ═══ -->
+        <section class="card">
+            <h2>Clinical Reasoning: Why Patients Present the Way They Do</h2>
+            <p>When a patient develops hyperglycaemia, the osmotic diuresis caused by glucose spilling into the urine explains polyuria and secondary polydipsia. Weight loss occurs because insulin deficiency (or resistance) prevents glucose uptake in muscle and adipose, promoting lipolysis and muscle catabolism. In type 1, the absolute lack of insulin also unleashes ketogenesis, leading to ketoacidosis.</p>
+            <p>Why does type 2 often present silently? Because insulin resistance develops gradually, and β-cells can initially compensate. The patient may have years of postprandial hyperglycaemia before fasting glucose rises above the diagnostic threshold. During this period, complications are already brewing — microvascular injury begins long before clinical diagnosis.</p>
+            <div class="card-pitfall">
+                <strong>Common diagnostic trap:</strong> Failing to screen for diabetes in asymptomatic patients with risk factors. By the time symptoms appear, many patients already have retinopathy, neuropathy, or even cardiovascular disease. Screen early, screen often.
+            </div>
+        </section>
+
+        <!-- ═══ DIFFERENTIAL DIAGNOSIS ═══ -->
+        <section class="card">
+            <h2>Differential Diagnosis</h2>
+            <p>When a patient presents with hyperglycaemia, the differential extends beyond the classic types of diabetes. Consider:</p>
+            <div class="table-wrap">
+                <table>
+                    <thead>
+                        <tr><th>Condition</th><th>Key Features</th><th>Distinguishing Tests</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Type 1 diabetes</td><td>Young age, lean, ketosis-prone, acute onset</td><td>Low/undetectable C-peptide, islet autoantibodies</td></tr>
+                        <tr><td>Type 2 diabetes</td><td>Older age, obesity, insidious onset, insulin resistance</td><td>Normal/high C-peptide, no autoantibodies</td></tr>
+                        <tr><td>LADA</td><td>Adult-onset, lean, slowly progressive, autoantibody positive</td><td>GAD/IA-2 positive, low C-peptide over time</td></tr>
+                        <tr><td>MODY</td><td>Young, non-obese, autosomal dominant family history</td><td>Genetic testing, preserved C-peptide</td></tr>
+                        <tr><td>Gestational diabetes</td><td>First detected in pregnancy, resolves postpartum</td><td>OGTT in pregnancy</td></tr>
+                        <tr><td>Secondary diabetes</td><td>Medication-induced (steroids, antipsychotics); endocrine disorders (Cushing&rsquo;s, acromegaly)</td><td>Clinical context, hormone assays</td></tr>
+                        <tr><td>Stress hyperglycaemia</td><td>Transient elevation during acute illness, usually resolves</td><td>No persistent hyperglycaemia after recovery</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- ═══ DIAGNOSTIC APPROACH ═══ -->
+        <section class="card">
+            <h2>Diagnostic Approach</h2>
+            <h3>Diagnostic Criteria (ADA 2024)</h3>
+            <ul>
+                <li><strong>Fasting plasma glucose (FPG) ≥ 126 mg/dL (7.0 mmol/L)</strong> — fasting defined as no caloric intake for ≥ 8 hours.</li>
+                <li><strong>2-hour plasma glucose ≥ 200 mg/dL (11.1 mmol/L)</strong> during 75-g oral glucose tolerance test (OGTT).</li>
+                <li><strong>HbA1c ≥ 6.5% (48 mmol/mol)</strong> — using a standardized method.</li>
+                <li><strong>Random plasma glucose ≥ 200 mg/dL (11.1 mmol/L)</strong> with classic symptoms of hyperglycaemia.</li>
+            </ul>
+            <div class="card-highlight">
+                <strong>Clinical nuance:</strong> HbA1c can be falsely low in haemoglobinopathies, anaemia, or chronic kidney disease. In these situations, use glucose-based criteria.
+            </div>
+
+            <h3>Laboratory Investigations</h3>
+            <ul>
+                <li><strong>HbA1c:</strong> Reflects average glucose over 2–3 months; used for diagnosis and monitoring.</li>
+                <li><strong>Fasting and postprandial glucose:</strong> Assess day-to-day control.</li>
+                <li><strong>C-peptide:</strong> Differentiates type 1 (low/absent) from type 2 (normal/high).</li>
+                <li><strong>Islet autoantibodies:</strong> GAD, IA-2, ZnT8, insulin — positive in type 1 and LADA.</li>
+                <li><strong>Lipid profile:</strong> Dyslipidaemia is common (high LDL, low HDL, high triglycerides).</li>
+                <li><strong>Renal function, urine albumin-creatinine ratio:</strong> Screen for diabetic kidney disease.</li>
+            </ul>
+
+            <h3>Dynamic Testing</h3>
+            <ul>
+                <li><strong>OGTT:</strong> Used for diagnosis of diabetes and gestational diabetes; also for prediabetes.</li>
+                <li><strong>Mixed meal tolerance test:</strong> Assesses β-cell function in research settings.</li>
+                <li><strong>Continuous glucose monitoring (CGM):</strong> Provides real-time glucose data, identifies patterns, and detects hypoglycaemia.</li>
+            </ul>
+
+            <h3>Imaging</h3>
+            <ul>
+                <li>Not routinely used for diagnosis; may be indicated to assess for pancreatic pathology (e.g., chronic pancreatitis, haemochromatosis) in secondary diabetes.</li>
+            </ul>
+        </section>
+
+        <!-- ═══ SEVERITY & RISK STRATIFICATION ═══ -->
+        <section class="card">
+            <h2>Severity Assessment &amp; Risk Stratification</h2>
+            <p>Assessing the severity of diabetes involves more than the glucose level. We evaluate glycaemic control, presence of complications, cardiovascular risk, and the patient&rsquo;s overall functional status.</p>
+            <div class="grid-2">
+                <div>
+                    <h4>Glycaemic Targets (ADA)</h4>
+                    <ul>
+                        <li><strong>HbA1c &lt; 7.0% (53 mmol/mol)</strong> for most non-pregnant adults.</li>
+                        <li><strong>Preprandial glucose:</strong> 80–130 mg/dL.</li>
+                        <li><strong>Peak postprandial glucose:</strong> &lt; 180 mg/dL.</li>
+                        <li>Individualize targets based on age, comorbidities, and hypoglycaemia risk.</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Risk Stratification Tools</h4>
+                    <ul>
+                        <li><strong>UKPDS risk engine:</strong> Estimates cardiovascular risk in type 2 diabetes.</li>
+                        <li><strong>ASCVD risk score:</strong> 10-year atherosclerotic cardiovascular disease risk.</li>
+                        <li><strong>Framingham score</strong> (modified for diabetes).</li>
+                        <li><strong>Diabetes complications severity index (DCSI).</strong></li>
+                    </ul>
+                </div>
+            </div>
+            <p>For patients with established complications (nephropathy, retinopathy, neuropathy, cardiovascular disease), risk is high and management must be aggressive, with frequent monitoring and specialist involvement.</p>
+        </section>
+
+        <!-- ═══ MANAGEMENT APPROACH ═══ -->
+        <section class="card">
+            <h2>Management Approach</h2>
+
+            <h3>Lifestyle Therapy</h3>
+            <p>Lifestyle intervention is the cornerstone of diabetes management and is effective at every stage of the disease.</p>
+            <ul>
+                <li><strong>Medical nutrition therapy:</strong> Individualized meal plans that emphasise whole grains, lean proteins, vegetables, and healthy fats. Carbohydrate counting and glycaemic index awareness are helpful for insulin-treated patients.</li>
+                <li><strong>Physical activity:</strong> At least 150 minutes of moderate-intensity aerobic exercise per week, plus resistance training twice weekly. Exercise improves insulin sensitivity and cardiovascular health.</li>
+                <li><strong>Weight management:</strong> Even modest weight loss (5–10%) can significantly improve glycaemia and reduce cardiovascular risk.</li>
+            </ul>
+
+            <h3>Pharmacotherapy</h3>
+            <p>Choice of pharmacotherapy depends on the type of diabetes, comorbidities, and patient preference. For type 1, insulin is essential. For type 2, a stepwise approach is used.</p>
+
+            <h4>Oral Antidiabetic Medications</h4>
+            <div class="table-wrap">
+                <table>
+                    <thead>
+                        <tr><th>Class</th><th>Examples</th><th>Mechanism</th><th>Key Considerations</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Metformin</td><td>Metformin</td><td>Reduces hepatic glucose production, improves insulin sensitivity</td><td>First-line; caution in renal impairment (eGFR &lt; 30)</td></tr>
+                        <tr><td>Sulphonylureas</td><td>Gliclazide, Glimepiride</td><td>Stimulate insulin secretion</td><td>Risk of hypoglycaemia and weight gain</td></tr>
+                        <tr><td>DPP-4 inhibitors</td><td>Sitagliptin, Vildagliptin</td><td>Increase incretin levels</td><td>Neutral weight, low hypoglycaemia risk</td></tr>
+                        <tr><td>SGLT2 inhibitors</td><td>Empagliflozin, Dapagliflozin</td><td>Promote urinary glucose excretion</td><td>CV and renal benefits; risk of DKA, UTI</td></tr>
+                        <tr><td>GLP-1 receptor agonists</td><td>Semaglutide, Liraglutide</td><td>Increase insulin, suppress glucagon, delay gastric emptying</td><td>Weight loss, CV benefit; GI side effects</td></tr>
+                        <tr><td>Thiazolidinediones</td><td>Pioglitazone</td><td>Improve insulin sensitivity</td><td>Fluid retention, weight gain, fracture risk</td></tr>
+                        <tr><td>Meglitinides</td><td>Repaglinide</td><td>Stimulate insulin secretion (short-acting)</td><td>Hypoglycaemia; taken with meals</td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h4>Insulin Therapy</h4>
+            <ul>
+                <li><strong>Basal insulin:</strong> Long-acting (glargine, detemir, degludec) — provides background insulin.</li>
+                <li><strong>Prandial insulin:</strong> Rapid-acting (aspart, lispro, glulisine) — covers meal-related glucose.</li>
+                <li><strong>Premixed insulin:</strong> Combined basal and prandial in fixed ratios.</li>
+                <li><strong>Insulin pumps:</strong> Continuous subcutaneous insulin infusion (CSII) for selected patients.</li>
+            </ul>
+            <div class="card-clinical">
+                <strong>Clinical pearl:</strong> In type 2 diabetes, insulin therapy should be initiated when HbA1c remains above target despite optimal oral therapy, or when symptoms of hyperglycaemia are severe. The approach is &ldquo;basal first&rdquo; — start with a long-acting insulin, titrate gradually, and add prandial insulin as needed.
+            </div>
+
+            <h3>Monitoring</h3>
+            <ul>
+                <li><strong>Self-monitoring of blood glucose (SMBG):</strong> Frequency depends on therapy; insulin-treated patients need more frequent checks.</li>
+                <li><strong>Continuous glucose monitoring (CGM):</strong> Provides real-time glucose data, trends, and alerts. Improves glycaemic control and reduces hypoglycaemia.</li>
+                <li><strong>HbA1c:</strong> Every 3–6 months.</li>
+                <li><strong>Lipid profile, blood pressure, renal function:</strong> Regularly screened.</li>
+            </ul>
+
+            <h3>Complications Prevention</h3>
+            <ul>
+                <li><strong>Retinopathy:</strong> Annual dilated eye examination.</li>
+                <li><strong>Nephropathy:</strong> Annual urine albumin-creatinine ratio and eGFR.</li>
+                <li><strong>Neuropathy:</strong> Annual foot examination; monofilament testing and vibration sense.</li>
+                <li><strong>Cardiovascular:</strong> BP control (&lt; 130/80 mmHg), statin therapy, antiplatelet therapy as indicated.</li>
+            </ul>
+
+            <h3>Special Populations</h3>
+            <ul>
+                <li><strong>Older adults:</strong> Glycaemic targets may be relaxed; avoid hypoglycaemia. Consider functional status and life expectancy.</li>
+                <li><strong>Pregnancy:</strong> Gestational diabetes requires insulin or metformin; glucose targets are tighter. Pre-existing diabetes needs preconception counselling and intensive management.</li>
+                <li><strong>CKD:</strong> Dose adjustments for medications (e.g., metformin, SGLT2 inhibitors). Insulin requirements may decrease as kidney function declines.</li>
+            </ul>
+        </section>
+
+        <!-- ═══ ENDOCRINE EMERGENCIES ═══ -->
+        <section class="card">
+            <h2>Endocrine Emergencies</h2>
+
+            <div class="card-emergency">
+                <h3 style="margin-top:0; color:#c0392b;">Diabetic Ketoacidosis (DKA)</h3>
+                <p><strong>Pathophysiology:</strong> Absolute or relative insulin deficiency leads to increased lipolysis and ketogenesis, causing metabolic acidosis, hyperglycaemia, and dehydration. Precipitated by infection, missed insulin, or stress.</p>
+                <ul>
+                    <li><strong>Diagnostic criteria:</strong> Blood glucose &gt; 250 mg/dL, arterial pH &lt; 7.30, bicarbonate &lt; 15 mEq/L, positive serum/urine ketones.</li>
+                    <li><strong>Management:</strong> IV fluids, insulin infusion, potassium replacement, treat precipitating cause. Monitor glucose and electrolytes closely.</li>
+                </ul>
+            </div>
+
+            <div class="card-emergency">
+                <h3 style="margin-top:0; color:#c0392b;">Hyperosmolar Hyperglycemic State (HHS)</h3>
+                <p><strong>Pathophysiology:</strong> Severe hyperglycaemia (often &gt; 600 mg/dL) with profound dehydration and hyperosmolality (&gt; 320 mOsm/kg) but little or no ketosis. More common in type 2 diabetes, often in elderly patients.</p>
+                <ul>
+                    <li><strong>Management:</strong> Vigorous IV fluid resuscitation, insulin therapy, correction of electrolytes. Slower correction of glucose to avoid cerebral oedema.</li>
+                </ul>
+            </div>
+
+            <div class="card-emergency">
+                <h3 style="margin-top:0; color:#c0392b;">Severe Hypoglycaemia</h3>
+                <p><strong>Definition:</strong> Blood glucose &lt; 54 mg/dL with neuroglycopenic symptoms (confusion, seizure, coma). Most common in insulin-treated patients and those on sulphonylureas.</p>
+                <ul>
+                    <li><strong>Management:</strong> Immediate glucose (oral if conscious, IV 50% dextrose if unconscious). Glucagon for severe cases. Identify and address underlying causes (missed meals, medication overdose, renal impairment).</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- ═══ COMPLICATIONS ═══ -->
+        <section class="card">
+            <h2>Complications</h2>
+            <div class="grid-2">
+                <div>
+                    <h4>Microvascular</h4>
+                    <ul>
+                        <li><strong>Retinopathy:</strong> Leading cause of blindness in working-age adults. Includes non-proliferative and proliferative stages.</li>
+                        <li><strong>Nephropathy:</strong> Progressive decline in eGFR, albuminuria. Leading cause of end-stage kidney disease.</li>
+                        <li><strong>Neuropathy:</strong> Sensory (distal symmetrical), autonomic (gastroparesis, erectile dysfunction), and focal neuropathies.</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Macrovascular</h4>
+                    <ul>
+                        <li><strong>Coronary artery disease:</strong> 2–4× increased risk.</li>
+                        <li><strong>Cerebrovascular disease:</strong> Stroke risk elevated.</li>
+                        <li><strong>Peripheral arterial disease:</strong> Increased risk of claudication and amputation.</li>
+                    </ul>
+                    <h4>Other</h4>
+                    <ul>
+                        <li>Infections (skin, foot, urinary tract).</li>
+                        <li>Periodontal disease.</li>
+                        <li>Hearing impairment.</li>
+                        <li>Psychosocial: depression, diabetes distress.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- ═══ PROGNOSIS ═══ -->
+        <section class="card">
+            <h2>Prognosis</h2>
+            <p>Life expectancy in people with diabetes is reduced by 5–10 years on average, primarily due to cardiovascular disease. However, this gap is narrowing with improved management. The prognosis is strongly influenced by:</p>
+            <ul>
+                <li>Glycaemic control (HbA1c).</li>
+                <li>Blood pressure and lipid control.</li>
+                <li>Presence and severity of complications.</li>
+                <li>Access to care and treatment adherence.</li>
+                <li>Social determinants of health.</li>
+            </ul>
+            <p>Patients who achieve target glycaemia, BP, and lipids, and who avoid smoking, have a much better prognosis. The DCCT and UKPDS trials showed that intensive glycaemic control reduces microvascular complications; long-term follow-up (EDIC, UKPDS 10-year) also showed cardiovascular benefits.</p>
+        </section>
+
+        <!-- ═══ COMMON PITFALLS ═══ -->
+        <section class="card card-pitfall">
+            <h2 style="margin-top:0;">Common Pitfalls</h2>
+            <ul>
+                <li><strong>Diagnostic pitfalls:</strong>
+                    <ul>
+                        <li>Relying solely on HbA1c in patients with anaemia or haemoglobinopathies.</li>
+                        <li>Failing to screen for type 1 or LADA in lean adult patients with new-onset diabetes.</li>
+                        <li>Missing secondary causes of diabetes (e.g., haemochromatosis, Cushing&rsquo;s).</li>
+                    </ul>
+                </li>
+                <li><strong>Therapeutic pitfalls:</strong>
+                    <ul>
+                        <li>Initiating insulin too late in type 2 diabetes, leading to prolonged hyperglycaemia and complications.</li>
+                        <li>Over-treating older adults with tight glycaemic targets, increasing hypoglycaemia risk.</li>
+                        <li>Not adjusting medications in CKD (e.g., metformin, SGLT2 inhibitors).</li>
+                        <li>Neglecting cardiovascular risk reduction (statins, BP control, weight management).</li>
+                    </ul>
+                </li>
+                <li><strong>Common errors in clinical practice:</strong>
+                    <ul>
+                        <li>Failure to screen for complications (retinopathy, nephropathy, neuropathy).</li>
+                        <li>Not considering patient preferences and psychosocial barriers.</li>
+                        <li>Inadequate patient education on hypoglycaemia management.</li>
+                    </ul>
+                </li>
+            </ul>
+        </section>
+
+        <!-- ═══ CLINICAL PEARLS ═══ -->
+        <section class="card">
+            <h2>Clinical Pearls</h2>
+            <div class="card-pearl">
+                <strong>Pearl 1:</strong> In a patient with new-onset diabetes and a BMI &lt; 25 kg/m², always check islet autoantibodies and C-peptide. LADA and type 1 can present in adulthood and are often misclassified as type 2.
+            </div>
+            <div class="card-pearl">
+                <strong>Pearl 2:</strong> The &ldquo;rule of 3&rdquo; in insulin titration: increase basal insulin by 2–4 units every 3 days until fasting glucose is at target; if hypoglycaemia occurs, reduce by 10–20%.
+            </div>
+            <div class="card-pearl">
+                <strong>Pearl 3:</strong> For patients with type 2 diabetes and established cardiovascular disease or chronic kidney disease, choose an SGLT2 inhibitor or GLP-1 receptor agonist with proven cardiovascular benefit (e.g., empagliflozin, semaglutide).
+            </div>
+            <div class="card-pearl">
+                <strong>Pearl 4:</strong> Hypoglycaemia unawareness is a serious complication. Consider CGM for patients with recurrent severe hypoglycaemia; it can restore awareness and improve safety.
+            </div>
+            <div class="card-pearl">
+                <strong>Pearl 5:</strong> In gestational diabetes, fasting glucose is the most important predictor of neonatal outcomes. Target fasting &lt; 95 mg/dL and 1-hour postprandial &lt; 140 mg/dL.
+            </div>
+        </section>
+
+        <!-- ═══ STEPWISE CLINICAL ALGORITHM ═══ -->
+        <section class="card">
+            <h2>Stepwise Clinical Algorithm</h2>
+            <p>The following algorithm summarizes the approach to the patient with diabetes, from diagnosis to long-term management.</p>
+
+            <div class="algorithm-box">
+                <div class="algorithm-step">
+                    <span class="step-label">Step 1</span>
+                    <div class="step-content"><strong>Establish diagnosis</strong> — Confirm with FPG, OGTT, HbA1c, or random glucose with symptoms. Differentiate type 1 vs type 2 vs other forms.</div>
+                </div>
+                <div class="algorithm-step">
+                    <span class="step-label">Step 2</span>
+                    <div class="step-content"><strong>Assess severity &amp; risk</strong> — HbA1c, lipid profile, renal function, blood pressure. Screen for complications (retinopathy, nephropathy, neuropathy, CVD risk).</div>
+                </div>
+                <div class="algorithm-step">
+                    <span class="step-label">Step 3</span>
+                    <div class="step-content"><strong>Initiate therapy</strong>
+                        <ul>
+                            <li><strong>Type 1:</strong> Basal-bolus insulin or insulin pump. Education on carbohydrate counting and sick-day rules.</li>
+                            <li><strong>Type 2:</strong> Metformin + lifestyle. Add SGLT2i, GLP-1 RA, SU, DPP-4i, or TZD based on comorbidities. Consider insulin when HbA1c remains above target.</li>
+                            <li><strong>LADA/MODY:</strong> Tailor to phenotype; LADA often progresses to insulin requirement.</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="algorithm-step">
+                    <span class="step-label">Step 4</span>
+                    <div class="step-content"><strong>Monitor &amp; titrate</strong> — SMBG or CGM; HbA1c every 3–6 months. Adjust medications based on glucose patterns and tolerability. Address hypoglycaemia.</div>
+                </div>
+                <div class="algorithm-step">
+                    <span class="step-label">Step 5</span>
+                    <div class="step-content"><strong>Prevent complications</strong> — Annual screening for retinopathy, nephropathy, neuropathy. Cardiovascular risk reduction (statins, antiplatelet, BP control).</div>
+                </div>
+                <div class="algorithm-step">
+                    <span class="step-label">Step 6</span>
+                    <div class="step-content"><strong>Patient education &amp; support</strong> — Continuous education on nutrition, exercise, medication adherence, and hypoglycaemia management. Address psychosocial factors and diabetes distress.</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ═══ TAKE-HOME MESSAGES ═══ -->
+        <section class="card card-takehome">
+            <h2 style="margin-top:0;">Take-Home Messages</h2>
+            <ol style="padding-left:1.4rem;">
+                <li><strong>Early diagnosis saves lives.</strong> Screen for diabetes in all adults with risk factors, and consider testing in anyone with unexplained symptoms.</li>
+                <li><strong>Classify correctly.</strong> Distinguishing type 1, type 2, LADA, and MODY guides therapy and prevents misdiagnosis.</li>
+                <li><strong>Lifestyle is foundational.</strong> Medical nutrition therapy and physical activity are effective at all stages and should be prescribed alongside pharmacotherapy.</li>
+                <li><strong>Glycaemic targets are individualized.</strong> Consider age, comorbidities, hypoglycaemia risk, and patient preferences when setting goals.</li>
+                <li><strong>In type 2 diabetes, choose medications with cardiovascular and renal benefits.</strong> SGLT2 inhibitors and GLP-1 receptor agonists are preferred in patients with high CV risk or CKD.</li>
+                <li><strong>Insulin is not a failure.</strong> Initiate basal insulin when oral agents are insufficient; it is a natural step in the progression of the disease.</li>
+                <li><strong>Prevent complications through annual screening.</strong> Retinopathy, nephropathy, and neuropathy can be delayed or prevented with early detection and management.</li>
+                <li><strong>Hypoglycaemia is dangerous and costly.</strong> Avoid it through careful medication selection, patient education, and use of CGM when appropriate.</li>
+                <li><strong>Diabetes is a team sport.</strong> Involve diabetes educators, dietitians, podiatrists, ophthalmologists, and cardiologists to provide comprehensive care.</li>
+                <li><strong>Never forget the patient.</strong> Compassionate, patient-centred care improves outcomes and quality of life. Listen to your patients; they are the experts in their own lives.</li>
+            </ol>
+        </section>
+
+        <!-- ═══ REFERENCES ═══ -->
+        <section class="card">
+            <h2>References &amp; Further Reading</h2>
+            <ul>
+                <li><strong>American Diabetes Association.</strong> Standards of Medical Care in Diabetes—2024. <em>Diabetes Care</em> 2024; 47(Suppl 1).</li>
+                <li><strong>European Society of Cardiology (ESC) Guidelines</strong> on cardiovascular disease management in patients with diabetes, 2023.</li>
+                <li><strong>Williams Textbook of Endocrinology</strong>, 14th edition. Melmed S, Auchus RJ, Goldfine AB, Koenig RJ, Rosen CJ, eds. Elsevier, 2023.</li>
+                <li><strong>DCCT/EDIC Research Group.</strong> Intensive diabetes treatment and cardiovascular outcomes in type 1 diabetes: the DCCT/EDIC study. <em>N Engl J Med</em> 2005; 353:2643–2653.</li>
+                <li><strong>UK Prospective Diabetes Study (UKPDS) Group.</strong> Intensive blood-glucose control with sulphonylureas or insulin compared with conventional treatment and risk of complications in patients with type 2 diabetes. <em>Lancet</em> 1998; 352:837–853.</li>
+                <li><strong>Zinman B, et al.</strong> Empagliflozin, cardiovascular outcomes, and mortality in type 2 diabetes. <em>N Engl J Med</em> 2015; 373:2117–2128.</li>
+                <li><strong>Marso SP, et al.</strong> Semaglutide and cardiovascular outcomes in patients with type 2 diabetes. <em>N Engl J Med</em> 2016; 375:1834–1844.</li>
+                <li><strong>International Diabetes Federation (IDF).</strong> Diabetes Atlas, 10th edition, 2021.</li>
+            </ul>
+        </section>
+
+        <!-- ═══ FOOTER ═══ -->
+        <footer class="footer">
+            <p>
+                <span class="brand">Dr. Hamid Fazal's Clinical Endocrinology &amp; Metabolic Medicine Series</span><br />
+                &copy; 2026 — All rights reserved. &bull; Built for bedside teaching and clinical excellence.
+            </p>
+        </footer>
+
+    </div>
+    <!-- /container -->
+
+</body>
+</html>
